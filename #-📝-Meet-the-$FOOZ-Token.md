@@ -199,10 +199,7 @@ To ensure voters understand the platform and its mechanics:
 
 ## 🔗 Related Resources
 
-- [FOOZ Tokenomics Analysis](../../_FOOZ_TOKEN/_DOCS/tokenomics-analysis.md)
-- [FOOZ DAO Governance](https://dao.fooz.io)
-- [Staking Guide](https://docs.fooz.io/staking)
-- [Token Dashboard](https://app.fooz.io/token)
+links coming soon 
 
 ---
 
