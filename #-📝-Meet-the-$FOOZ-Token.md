@@ -1,4 +1,4 @@
-# 📝 Meet the $FOOZ Token — Quest Support & Tokenomics Documentation
+Quest Support & Tokenomics Documentation
 
 ## 🎯 Purpose
 This document supports the "Meet the $FOOZ Token" onboarding quest. It provides all the essential information about the $FOOZ token, its economics, governance, and how users can participate and earn. Reading this page is required to complete the quest on the QuestN platform.
